@@ -2,7 +2,7 @@
 
 > Components, deployment, key flows (create, data plane, delete).
 
-> Inspired by [Agent Substrate](https://github.com/agent-substrate/substrate). Built on a gVisor proof of concept validated on a managed Kubernetes cluster (kernel 5.4, cgroup v1) and on [Agent-Sandbox v1](https://github.com/agent-sandbox/agent-sandbox).
+> Inspired by [Agent Substrate](https://github.com/agent-substrate/substrate). Built on a gVisor proof of concept first validated on a managed Kubernetes cluster and on [Agent-Sandbox v1](https://github.com/agent-sandbox/agent-sandbox). It runs on Linux kernel 4.15 or later with cgroup v1 or v2.
 
 ## 1. Overview
 

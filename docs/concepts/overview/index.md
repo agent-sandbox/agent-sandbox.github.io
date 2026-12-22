@@ -65,7 +65,7 @@ Principle ([02](https://agent-sandbox.github.io/docs/design/scheduling-lease/ind
 3. It asks that Workerlet to create the sandbox. The Workerlet admits it against its own capacity, sets up the network, starts gVisor and envd, and answers.
 4. The replica writes the sandbox record and returns. If the Worker was full it retries on another (up to 3 attempts); if no Worker fits it **waits** up to `createTimeout` while the WorkerScaler adds one.
 
-Later requests carry the ID, whose Worker segment routes the data plane straight to the right Pod. See [01](https://agent-sandbox.github.io/docs/concepts/architecture/index.md), [sandbox-id](https://agent-sandbox.github.io/docs/concepts/sandbox-id/index.md).
+Later requests carry the ID, whose Worker segment routes the data plane straight to the right Pod. See [01](https://agent-sandbox.github.io/docs/design/architecture/index.md), [sandbox-id](https://agent-sandbox.github.io/docs/concepts/sandbox-id/index.md).
 
 ### 5.2 A sandbox ends
 

@@ -102,7 +102,7 @@ Verified there: kernel 5.4 (TencentOS), cgroup v1, gVisor release-20261123.0, te
 ## 8. Security
 
 - Replace both `REPLACE_ME` credentials ([install.md §2](https://agent-sandbox.github.io/docs/get-started/install/index.md)); give each user or application its own API key.
-- Worker Pods hold no cluster credentials. The tenant boundary is gVisor: treat a Worker and its sandboxes as one trust domain ([01](https://agent-sandbox.github.io/docs/concepts/architecture/index.md)).
+- Worker Pods hold no cluster credentials. The tenant boundary is gVisor: treat a Worker and its sandboxes as one trust domain ([01](https://agent-sandbox.github.io/docs/design/architecture/index.md)).
 - Leave `SANDBOX_SYS_ADMIN` off unless users need to mount filesystems.
 - DNS queries are not filtered and egress is controlled by IP only; domain allow-lists are not supported yet ([04 §8](https://agent-sandbox.github.io/docs/design/network/index.md)).
 
